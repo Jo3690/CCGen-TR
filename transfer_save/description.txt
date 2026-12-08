@@ -1,0 +1,1 @@
+We provide finetune.ckpt as the weight file here.

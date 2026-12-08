@@ -1,0 +1,1 @@
+Checkpoint file for pretrained generative model of EmiGen-RL
